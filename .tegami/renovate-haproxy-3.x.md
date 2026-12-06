@@ -3,4 +3,4 @@ packages:
   hippo: patch
 ---
 
-### Upgrade haproxy docker tag to v3.4.8
+### Upgrade haproxy docker tag to v3.4.9
