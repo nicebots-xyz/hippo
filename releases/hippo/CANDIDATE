@@ -1,3 +1,3 @@
-source=f4edf35cc209f38a21a66d2cf20baf7a8d565551
+source=c32eb86d83ca4d898343f924df9bca4ae0376c54
 pg=18
-image=ghcr.io/nicebots-xyz/hippo@sha256:1130e5cca7c2db24d6c2f3ea88f8da8bf2e44b45e673f04926a92f9cdaf2d6a0
+image=ghcr.io/nicebots-xyz/hippo@sha256:d7e4a6cf78a2b884335a72f5a63b1fa26dbce8bd5d5a3bacc1d8ff6d562d6f53
