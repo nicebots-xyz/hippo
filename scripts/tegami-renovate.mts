@@ -90,7 +90,7 @@ const bullets = [...after]
   .filter(([pkg, ext]) => before.get(pkg)?.version !== ext.version)
   .map(([pkg, ext]) => {
     const from = before.get(pkg);
-    const change = from ? `${upstreamVersion(from.version)} → ${upstreamVersion(ext.version)}` : `added at ${upstreamVersion(ext.version)}`;
+    const change = from ? `${upstreamVersion(from.version)} to ${upstreamVersion(ext.version)}` : `added at ${upstreamVersion(ext.version)}`;
     const notes = ext.upstream ? ` ([release notes](${ext.upstream}/releases))` : "";
     return `- ${ext.name} ${change}${notes}`;
   });
