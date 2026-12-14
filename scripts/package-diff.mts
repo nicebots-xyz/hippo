@@ -28,7 +28,7 @@ for (const key of [...new Set([...previous.keys(), ...candidate.keys()])].sort()
   const [from, to] = [previous.get(key), candidate.get(key)];
   if (from === to) continue;
   const [kind, name] = key.split(" ");
-  const change = !from ? `${to} (added)` : !to ? `${from} (removed)` : `${from} → ${to}`;
+  const change = !from ? `${to} (added)` : !to ? `${from} (removed)` : `${from} to ${to}`;
   lines.push(`- \`${name}\` (${kind}): ${change}`);
 }
 
