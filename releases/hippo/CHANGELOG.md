@@ -1,3 +1,36 @@
+## hippo@0.2.2
+
+### Upgrade docker/dockerfile docker tag to v1.29.0 ([#59](https://github.com/nicebots-xyz/hippo/pull/59))
+
+
+
+### Upgrade dependency etcd-io/etcd to v3.7.4 ([#64](https://github.com/nicebots-xyz/hippo/pull/64))
+
+
+
+### Upgrade haproxy docker tag to v3.5.0 ([#65](https://github.com/nicebots-xyz/hippo/pull/65))
+
+
+
+### Update python lock file ([#62](https://github.com/nicebots-xyz/hippo/pull/62))
+
+
+
+### Upgrade dependency psycopg to v3.3.10 ([#51](https://github.com/nicebots-xyz/hippo/pull/51))
+
+
+
+### Package changes
+
+<details>
+<summary>3 packages changed in the image</summary>
+
+- `click` (pip): 8.5.0 to 8.5.1
+- `dnspython` (pip): 2.9.1 to 2.9.2
+- `psycopg` (pip): 3.3.7 to 3.3.10
+
+</details>
+
 ## hippo@0.2.1
 
 ### Upgrade PostgreSQL to 18.7 ([#55](https://github.com/nicebots-xyz/hippo/pull/55))
