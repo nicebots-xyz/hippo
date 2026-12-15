@@ -9,7 +9,7 @@
 
 pgvector:
   package: postgresql-18-pgvector
-  version: 0.8.7-2.pgdg13+1
+  version: 1.0.0-1.pgdg13+1
   upgrade: alter
   upstream: https://github.com/pgvector/pgvector
 
