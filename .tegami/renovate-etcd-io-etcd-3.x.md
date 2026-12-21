@@ -3,4 +3,4 @@ packages:
   hippo: patch
 ---
 
-### Upgrade dependency etcd-io/etcd to v3.7.4
+### Upgrade dependency etcd-io/etcd to v3.7.5
