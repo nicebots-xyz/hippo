@@ -1,3 +1,73 @@
+## hippo-ext@0.2.2
+
+### Upgrade pgdg extensions (needs alter extension) (postgresql-18-cron, postgresql-18-hypopg, postgresql-18-partman, postgresql-18-pg-stat-kcache, postgresql-18-pgaudit, postgresql-18-pgvector and 1 more) ([#58](https://github.com/nicebots-xyz/hippo/pull/58))
+
+- pgvector 0.8.7 to 0.8.7 ([release notes](https://github.com/pgvector/pgvector/releases))
+- pg_cron 1.6.8 to 1.6.8 ([release notes](https://github.com/citusdata/pg_cron/releases))
+- pg_partman 5.5.0 to 5.5.1 ([release notes](https://github.com/pgpartman/pg_partman/releases))
+- pgaudit 18.0 to 18.1 ([release notes](https://github.com/pgaudit/pgaudit/releases))
+- pg_repack 1.5.3 to 1.5.3 ([release notes](https://github.com/reorg/pg_repack/releases))
+- hypopg 1.4.5 to 1.4.6 ([release notes](https://github.com/HypoPG/hypopg/releases))
+- pg_stat_kcache 2.3.2 to 2.3.2 ([release notes](https://github.com/powa-team/pg_stat_kcache/releases))
+
+Once every member runs the new image, update the extensions on the leader in each database where they are installed:
+
+```sql
+ALTER EXTENSION pg_partman UPDATE;
+ALTER EXTENSION pgaudit UPDATE;
+ALTER EXTENSION hypopg UPDATE;
+```
+
+pg_partman's fixes to `partition_data_time()`, `partition_data_proc()`, `inherit_template_properties()` and `show_partition_info()`, and partition pruning with `uuid7_time_encoder()`, only apply after the update. The pgaudit and hypopg updates only record the new version.
+
+### Upgrade docker/dockerfile docker tag to v1.29.0 ([#59](https://github.com/nicebots-xyz/hippo/pull/59))
+
+
+
+### Upgrade dependency etcd-io/etcd to v3.7.5 ([#64](https://github.com/nicebots-xyz/hippo/pull/64))
+
+
+
+### Upgrade haproxy docker tag to v3.5.1 ([#65](https://github.com/nicebots-xyz/hippo/pull/65))
+
+
+
+### Update python lock file ([#62](https://github.com/nicebots-xyz/hippo/pull/62))
+
+
+
+### Upgrade dependency patroni to v4.1.6 ([#79](https://github.com/nicebots-xyz/hippo/pull/79))
+
+
+
+### Upgrade dependency psycopg to v3.3.10 ([#51](https://github.com/nicebots-xyz/hippo/pull/51))
+
+
+
+### Package changes
+
+<details>
+<summary>16 packages changed in the image</summary>
+
+- `postgresql-18-cron` (deb): 1.6.8-1.pgdg13+2 to 1.6.8-2.pgdg13+1
+- `postgresql-18-hypopg` (deb): 1.4.5-1.pgdg13+1 to 1.4.6-1.pgdg13+1
+- `postgresql-18-partman` (deb): 5.5.0-1.pgdg13+1 to 5.5.1-1.pgdg13+1
+- `postgresql-18-pg-stat-kcache` (deb): 2.3.2-1.pgdg13+2 to 2.3.2-2.pgdg13+1
+- `postgresql-18-pgaudit` (deb): 18.0-3.pgdg13+1 to 18.1-1.pgdg13+1
+- `postgresql-18-pgvector` (deb): 0.8.7-1.pgdg13+1 to 0.8.7-2.pgdg13+1
+- `postgresql-18-repack` (deb): 1.5.3-1.pgdg13+2 to 1.5.3-3.pgdg13+1
+- `certifi` (pip): 2026.10.23 (removed)
+- `charset-normalizer` (pip): 3.5.2 (removed)
+- `click` (pip): 8.5.0 to 8.5.1
+- `dnspython` (pip): 2.9.1 to 2.9.2
+- `idna` (pip): 3.20 (removed)
+- `patroni` (pip): 4.1.5 to 4.1.6
+- `psycopg` (pip): 3.3.7 to 3.3.10
+- `py-consul` (pip): 1.8.0 (removed)
+- `requests` (pip): 2.34.2 (removed)
+
+</details>
+
 ## hippo-ext@0.2.1
 
 ### Upgrade PostgreSQL to 18.7 ([#55](https://github.com/nicebots-xyz/hippo/pull/55))
