@@ -1,3 +1,46 @@
+## hippo@0.2.2
+
+### Upgrade docker/dockerfile docker tag to v1.29.0 ([#59](https://github.com/nicebots-xyz/hippo/pull/59))
+
+
+
+### Upgrade dependency etcd-io/etcd to v3.7.5 ([#64](https://github.com/nicebots-xyz/hippo/pull/64))
+
+
+
+### Upgrade haproxy docker tag to v3.5.1 ([#65](https://github.com/nicebots-xyz/hippo/pull/65))
+
+
+
+### Update python lock file ([#62](https://github.com/nicebots-xyz/hippo/pull/62))
+
+
+
+### Upgrade dependency patroni to v4.1.6 ([#79](https://github.com/nicebots-xyz/hippo/pull/79))
+
+
+
+### Upgrade dependency psycopg to v3.3.10 ([#51](https://github.com/nicebots-xyz/hippo/pull/51))
+
+
+
+### Package changes
+
+<details>
+<summary>9 packages changed in the image</summary>
+
+- `certifi` (pip): 2026.10.23 (removed)
+- `charset-normalizer` (pip): 3.5.2 (removed)
+- `click` (pip): 8.5.0 to 8.5.1
+- `dnspython` (pip): 2.9.1 to 2.9.2
+- `idna` (pip): 3.20 (removed)
+- `patroni` (pip): 4.1.5 to 4.1.6
+- `psycopg` (pip): 3.3.7 to 3.3.10
+- `py-consul` (pip): 1.8.0 (removed)
+- `requests` (pip): 2.34.2 (removed)
+
+</details>
+
 ## hippo@0.2.1
 
 ### Upgrade PostgreSQL to 18.7 ([#55](https://github.com/nicebots-xyz/hippo/pull/55))
